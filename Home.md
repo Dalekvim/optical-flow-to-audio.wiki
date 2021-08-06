@@ -1,5 +1,5 @@
 # Welcome to the Optical Flow to Audio wiki!
-The aim of this project is to produce software that can extract information from video, using techniques from computer vision, and convert that into sound. The motivation behind this is to allow the blind to see with sound.
+The aim of this project is to produce software that can extract information from video, using techniques from computer vision, and convert that into sound. The motivation behind this is to allow the blind to see with their ears.
 
 ## Extracting Information
 What information about their surroundings is most important to a blind person? Of course, they should be given some information about distances to objects and linking into that they should also be able to hear movement (any change in the image not caused by their motion). But we also need to consider what is not important. For example, the author believes that the colour/intensity information in the video should not be directly conveyed through audio. This restriction differs from most existing seeing-with-sound technologies.
